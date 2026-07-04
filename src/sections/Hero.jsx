@@ -1,0 +1,62 @@
+// src/sections/Hero.jsx
+import { FaGithub, FaLinkedin, FaTwitter, FaFacebook, FaDownload } from 'react-icons/fa';
+import profileImage from '../assets/jgb.png';
+
+export default function Hero() {
+  return (
+    <section id="home" className="min-h-screen bg-[#050a12] text-white flex items-center pt-24 pb-12 px-6 sm:px-16 md:px-24">
+      <div className="max-w-7xl mx-auto w-full grid md:grid-cols-2 gap-12 items-center">
+        
+        {/* Glowing Ring Wrapper: First on mobile, second on desktop */}
+        <div className="flex justify-center md:justify-end order-1 md:order-2">
+          <div className="relative w-64 h-64 sm:w-[380px] sm:h-[380px] rounded-full border-[5px] border-[#00df9a] flex items-center justify-center shadow-[0_0_40px_rgba(0,223,154,0.15)] bg-transparent overflow-hidden">
+            
+            {/* Profile Image - Fixed with object-cover and explicit internal rounding */}
+            <img 
+              src={profileImage} 
+              alt="Jonathan George Blaize Purification" 
+              className="w-full h-full object-cover object-center rounded-full absolute p-1.5 z-10" 
+            />
+
+            {/* Inner Ring Text Wrapper (Fallback background text) */}
+            <span className="text-slate-300 font-normal text-center px-8 text-sm sm:text-base tracking-wide leading-relaxed">
+              Jonathan George Blaize Purification
+            </span>
+            
+          </div>
+        </div>
+
+        {/* Text Elements: Second on mobile, first on desktop */}
+        <div className="text-left order-2 md:order-1">
+          <h1 className="text-5xl sm:text-[64px] font-black tracking-tight leading-[1.1] text-white">
+            Hi, I'm <span className="text-[#00df9a] block mt-1">Jonathan George Blaize Purification</span>
+          </h1>
+          
+          <p className="mt-6 text-lg sm:text-xl text-slate-400 font-normal tracking-wide">
+            Full Stack Developer / Frontend Engineer
+          </p>
+          
+          {/* Download Button */}
+          <div className="mt-8">
+            <a 
+              href="https://drive.google.com/file/d/1pGfkXyCGL_ZDs3H_34Sf2Tn4U9ioJcLP/view?usp=sharing" 
+              download="Jonathan_Purification_Resume.pdf"
+              className="inline-flex items-center gap-2 bg-[#00df9a] hover:bg-[#00c789] text-[#050a12] font-bold px-7 py-3 rounded-full transition-all duration-300 shadow-md"
+            >
+              <FaDownload className="text-sm" /> Download Resume
+            </a>
+          </div>
+
+          {/* Social Links Layout */}
+          <div className="mt-10 flex space-x-6 text-xl text-slate-400">
+            <a href="https://github.com/GeorgeBlaize" target="_blank" rel="noreferrer" className="hover:text-[#00df9a] transition-colors duration-200"><FaGithub /></a>
+            <a href="https://www.linkedin.com/in/jonathan-george-blaize-purification-5780341b2/" target="_blank" rel="noreferrer" className="hover:text-[#00df9a] transition-colors duration-200"><FaLinkedin /></a>
+            <a href="https://x.com/blaize_geo75489" target="_blank" rel="noreferrer" className="hover:text-[#00df9a] transition-colors duration-200"><FaTwitter /></a>
+            <a href="https://www.facebook.com/george.blaize25" target="_blank" rel="noreferrer" className="hover:text-[#00df9a] transition-colors duration-200"><FaFacebook /></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
+}
