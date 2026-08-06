@@ -1,6 +1,7 @@
 // src/components/Navbar.jsx
 import { useState } from 'react';
-import { HiMenu, HiX } from 'react-icons/hi'; 
+import { Link } from 'react-router-dom';
+import { HiMenu, HiX } from 'react-icons/hi';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -18,30 +19,30 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 w-full bg-[#050a12] text-white z-50 border-b border-slate-900 shadow-md">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
         <div className="flex items-center justify-between h-20">
-          
+
           {/* Brand Logo */}
-          <div className="flex-shrink-0 font-black text-xl tracking-wider text-[#00df9a]">
+          <Link to="/#home" className="flex-shrink-0 font-black text-xl tracking-wider text-[#00df9a]">
             JONATHAN.P
-          </div>
-          
+          </Link>
+
           {/* Desktop/Laptop Link Menu */}
           {/* REMOVED 'hidden md:flex' / FORCED flex on screens larger than 640px (xs/sm laptop displays) */}
           <div className="hidden min-[640px]:flex items-center gap-x-4 md:gap-x-8">
             {navLinks.map((link) => (
-              <a 
-                key={link.name} 
-                href={link.href} 
+              <Link
+                key={link.name}
+                to={`/${link.href}`}
                 className="text-slate-300 hover:text-[#00df9a] text-xs md:text-sm font-semibold tracking-wide transition-colors duration-200 whitespace-nowrap"
               >
                 {link.name}
-              </a>
+              </Link>
             ))}
           </div>
 
           {/* Mobile Hamburger Button Toggle */}
           <div className="min-[640px]:hidden">
-            <button 
-              onClick={() => setIsOpen(!isOpen)} 
+            <button
+              onClick={() => setIsOpen(!isOpen)}
               className="text-2xl text-slate-300 hover:text-[#00df9a] focus:outline-none transition-colors"
             >
               {isOpen ? <HiX /> : <HiMenu />}
@@ -55,14 +56,14 @@ export default function Navbar() {
       {isOpen && (
         <div className="min-[640px]:hidden bg-[#09101c] border-b border-slate-800 px-6 py-4 space-y-3">
           {navLinks.map((link) => (
-            <a
+            <Link
               key={link.name}
-              href={link.href}
+              to={`/${link.href}`}
               onClick={() => setIsOpen(false)}
               className="block text-slate-300 font-medium hover:text-[#00df9a] transition-colors py-1"
             >
               {link.name}
-            </a>
+            </Link>
           ))}
         </div>
       )}

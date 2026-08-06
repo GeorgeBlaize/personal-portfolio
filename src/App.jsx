@@ -1,23 +1,21 @@
+import { Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
-import Hero from './sections/Hero';
-import About from './sections/About';
-import Skills from './sections/Skills';
-import EducationExperience from './sections/EducationExperience';
-import Projects from './sections/Projects';
-import Contact from './sections/Contact';
 import Footer from './components/Footer';
+import ScrollToHash from './components/ScrollToHash';
+import Home from './pages/Home';
+import ProjectDetail from './pages/ProjectDetail';
 import './App.css';
+
 export default function App() {
   return (
     <div className="bg-slate-950 font-sans antialiased text-slate-200">
+      <ScrollToHash />
       <Navbar />
       <main>
-        <Hero />
-        <About />
-        <Skills />
-        <EducationExperience />
-        <Projects />
-        <Contact />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/projects/:slug" element={<ProjectDetail />} />
+        </Routes>
       </main>
       <Footer />
     </div>
