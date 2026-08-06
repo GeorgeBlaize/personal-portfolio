@@ -32,18 +32,24 @@ export default function Hero() {
             Hi, I'm <span className="text-[#00df9a] block mt-1">Jonathan George Blaize Purification</span>
           </h1>
           
-          <p className="mt-6 text-lg sm:text-xl text-slate-400 font-normal tracking-wide">
-            Full Stack Developer / Frontend Engineer
-          </p>
-          
-          {/* Download Button */}
-          <div className="mt-8">
-            <a 
-              href="https://drive.google.com/file/d/1pGfkXyCGL_ZDs3H_34Sf2Tn4U9ioJcLP/view?usp=sharing" 
+          <div className="mt-6 inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#00df9a]/30 bg-[#00df9a]/10 text-[#00df9a] text-sm sm:text-base font-semibold tracking-wide">
+            Full Stack Developer
+          </div>
+
+          {/* Call to Action Buttons */}
+          <div className="mt-8 flex flex-wrap items-center gap-4">
+            <a
+              href="https://drive.google.com/file/d/1pGfkXyCGL_ZDs3H_34Sf2Tn4U9ioJcLP/view?usp=sharing"
               download="Jonathan_Purification_Resume.pdf"
               className="inline-flex items-center gap-2 bg-[#00df9a] hover:bg-[#00c789] text-[#050a12] font-bold px-7 py-3 rounded-full transition-all duration-300 shadow-md"
             >
               <FaDownload className="text-sm" /> Download Resume
+            </a>
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-2 border border-slate-600 hover:border-[#00df9a] text-slate-200 hover:text-[#00df9a] font-bold px-7 py-3 rounded-full transition-all duration-300"
+            >
+              Let's Talk
             </a>
           </div>
 
