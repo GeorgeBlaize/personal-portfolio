@@ -70,6 +70,23 @@ const projects = [
     future:
       'Add SMS/email alerts to nearby matching donors when a new urgent request is posted, and a donation-history-based eligibility countdown (56-day rule) shown directly on a donor profile.',
   },
+  {
+    id: 5,
+    slug: 'tourist-guide',
+    name: 'The Tourist Guide',
+    tagline: 'A Tourism Management System for Bangladesh',
+    gradient: 'from-cyan-500 to-blue-700',
+    stack:
+      'React (Vite), React Router, Tailwind CSS + DaisyUI, Firebase Auth, TanStack Query, Axios, React Hook Form, Stripe, Framer Motion, Swiper — Node.js, Express, MongoDB, JWT, Stripe',
+    desc: 'A full-featured tourism management system for exploring, booking, and sharing travel experiences across Bangladesh, with role-based dashboards for Tourist, Tour Guide, and Admin. Tourists browse packages, book tours with Stripe checkout, and share travel stories; guides review and act on assigned bookings; admins manage packages, users, and platform-wide stats.',
+    live: 'https://tourist-guide-georgeblaize.netlify.app',
+    githubClient: 'https://github.com/GeorgeBlaize/tourist-guide-client',
+    githubServer: 'https://github.com/GeorgeBlaize/tourist-guide-server',
+    challenges:
+      "Coordinating a booking status pipeline (pending → in-review → accepted/rejected) across three roles so a tour guide's accept/reject action, a Stripe payment webhook, and the tourist's dashboard view all stay in sync, while also keeping Firebase-authenticated private routes from bouncing users to login on a page reload.",
+    future:
+      'Add real-time in-app messaging between tourists and tour guides, itinerary sharing/export, and a review-and-rating system for completed tours.',
+  },
 ];
 
 export default projects;
