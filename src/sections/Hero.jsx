@@ -48,7 +48,7 @@ export default function Hero() {
         </div>
 
         {/* Glowing Ring Wrapper: second in DOM, so it lands on the right at desktop width */}
-        <div className="w-1/2 max-md:w-full flex justify-end max-md:justify-center">
+        <div className="w-1/2 max-md:w-full flex justify-center">
           <div className="relative w-64 h-64 sm:w-[380px] sm:h-[380px] md:w-64 md:h-64 lg:w-[380px] lg:h-[380px] shrink-0 rounded-full border-[5px] border-[#00df9a] flex items-center justify-center shadow-[0_0_40px_rgba(0,223,154,0.15)] bg-transparent overflow-hidden">
 
             {/* Profile Image - Fixed with object-cover and explicit internal rounding */}
