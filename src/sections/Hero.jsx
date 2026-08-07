@@ -22,8 +22,10 @@ export default function Hero() {
           {/* Call to Action Buttons */}
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
-              href="https://drive.google.com/file/d/1pGfkXyCGL_ZDs3H_34Sf2Tn4U9ioJcLP/view?usp=sharing"
+              href="https://drive.google.com/uc?export=download&id=1OIl8QzRnKFRMlS0CSN-KYY1NzflMnaGT"
               download="Jonathan_Purification_Resume.pdf"
+              target="_blank"
+              rel="noreferrer"
               className="inline-flex items-center gap-2 bg-[#00df9a] hover:bg-[#00c789] text-[#050a12] font-bold px-7 py-3 rounded-full transition-all duration-300 shadow-md"
             >
               <FaDownload className="text-sm" /> Download Resume
